@@ -1,3 +1,9 @@
+# Home Assistant Configuration Sites
+
+[Ecobee](https://www.home-assistant.io/components/ecobee/)
+
+[HomeKit](https://www.home-assistant.io/components/homekit_controller/)
+
 # Links to Component Sites
 
 [Sense](https://sense.com/)
